@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700">
+  <rect width="900" height="700" fill="#0b1c45"/>
+  <rect x="0" y="0" width="900" height="700" fill="none" stroke="#ddc98d" stroke-width="4"/>
+  <circle cx="450" cy="330" r="116" fill="none" stroke="#ddc98d" stroke-width="3" opacity="0.6"/>
+  <text x="50%" y="506" font-family="Arial, sans-serif" font-size="32" fill="#ddc98d" text-anchor="middle">PLACEHOLDER IMMAGINE</text>
+</svg>

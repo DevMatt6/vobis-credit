@@ -1,54 +1,188 @@
-import { motion } from 'framer-motion';
-import { ContattiFormSection } from '@/sections/ContattiFormSection';
+import { PageHeaderSection } from "@/sections/PageHeaderSection";
+import { motion } from "framer-motion";
+import { Mail, Phone, MapPin } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Label } from "@/components/ui/label";
+
+const contatti = [
+	{
+		name: "Riccardo Achilli",
+		role: "Founder & CEO",
+		email: "r.achilli@vobiscredit.it",
+		phone: "+39 392-7722177",
+	},
+	{
+		name: "Dott. Francesco Trotta",
+		role: "Responsabile Strategico – Closing, Acquisto e Gestione del Credito",
+		email: "f.trotta@vobiscredit.it",
+		phone: "+39 392-7707780",
+	},
+	{
+		name: "Pino Cascioli",
+		role: "Managing Director",
+		email: "p.cascioli@vobiscredit.it",
+		phone: "+39 392-7931777",
+	},
+];
 
 export function Contatti() {
-  return (
-    <main>
-      {/* Page Hero */}
-      <section className="bg-gradient-to-br from-[#1a3a6b] to-[#0d2240] pt-32 pb-20 px-4">
-        <div className="max-w-7xl mx-auto text-center">
-          <motion.span
-            initial={{ opacity: 0, y: -10 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="inline-block text-[#f47820] font-bold uppercase text-sm tracking-widest mb-3"
-          >
-            Siamo a tua disposizione
-          </motion.span>
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.1 }}
-            className="text-4xl sm:text-5xl font-black text-white mb-4"
-          >
-            Contatti
-          </motion.h1>
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2 }}
-            className="text-gray-300 text-lg max-w-xl mx-auto"
-          >
-            Contattaci per un preventivo gratuito o per qualsiasi informazione sui nostri servizi.
-            Rispondiamo entro 24 ore lavorative.
-          </motion.p>
-        </div>
-      </section>
+	return (
+		<main>
+			<PageHeaderSection
+				eyebrow="Contatti"
+				title="Parliamo del tuo progetto"
+				subtitle="Il nostro team è a disposizione per analizzare le tue esigenze e offrire soluzioni su misura."
+			/>
 
-      <ContattiFormSection />
+			<section className="py-24 bg-white">
+				<div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+					<div className="grid lg:grid-cols-2 gap-14">
+						{/* Form */}
+						<motion.div
+							initial={{ opacity: 0, y: 20 }}
+							whileInView={{ opacity: 1, y: 0 }}
+							viewport={{ once: true }}
+							transition={{ duration: 0.6 }}
+							className="bg-[#0b1c45]/10 p-8"
+						>
+							<h2 className="font-serif text-2xl font-bold text-[#0b1c45] mb-6">
+								Inviaci un messaggio
+							</h2>
+							<form className="flex flex-col gap-5">
+								<div>
+									<Label htmlFor="nome" className="text-[#0b1c45] mb-1.5 block">
+										Nome e Cognome
+									</Label>
+									<Input
+										id="nome"
+										placeholder="Il tuo nome"
+										className="bg-white"
+									/>
+								</div>
+								<div>
+									<Label
+										htmlFor="email"
+										className="text-[#0b1c45] mb-1.5 block"
+									>
+										Email
+									</Label>
+									<Input
+										id="email"
+										type="email"
+										placeholder="nome@azienda.it"
+										className="bg-white"
+									/>
+								</div>
+								<div>
+									<Label
+										htmlFor="azienda"
+										className="text-[#0b1c45] mb-1.5 block"
+									>
+										Azienda
+									</Label>
+									<Input
+										id="azienda"
+										placeholder="Nome azienda (opzionale)"
+										className="bg-white"
+									/>
+								</div>
+								<div>
+									<Label
+										htmlFor="messaggio"
+										className="text-[#0b1c45] mb-1.5 block"
+									>
+										Messaggio
+									</Label>
+									<Textarea
+										id="messaggio"
+										placeholder="Descrivi la tua richiesta"
+										className="bg-white min-h-32"
+									/>
+								</div>
+								<Button
+									type="submit"
+									size="lg"
+									className="bg-[#0b1c45] hover:bg-[#17306d] text-white font-bold"
+								>
+									Invia Richiesta
+								</Button>
+							</form>
+						</motion.div>
 
-      {/* Mappa */}
-      <section className="h-80 w-full">
-        <iframe
-          title="Sede Se.co. Transport"
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2968.123!2d12.6167!3d42.0333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132f60c0e0000001%3A0x0!2sVia+Pietro+Nenni+10+Monterotondo!5e0!3m2!1sit!2sit!4v1"
-          width="100%"
-          height="100%"
-          style={{ border: 0 }}
-          allowFullScreen
-          loading="lazy"
-          referrerPolicy="no-referrer-when-downgrade"
-        />
-      </section>
-    </main>
-  );
+						{/* Info */}
+						<motion.div
+							initial={{ opacity: 0, y: 20 }}
+							whileInView={{ opacity: 1, y: 0 }}
+							viewport={{ once: true }}
+							transition={{ duration: 0.6, delay: 0.1 }}
+						>
+							<div className="mb-10">
+								<h2 className="font-serif text-2xl font-bold text-[#0b1c45] mb-4">
+									Sede Legale
+								</h2>
+								<div className="flex items-start gap-3 text-gray-600 mb-2">
+									<MapPin className="w-5 h-5 text-[#ddc98d] mt-0.5 shrink-0" />
+									<span>Viale dell'Arte 19/a – 00144 Roma</span>
+								</div>
+								<div className="flex items-center gap-3 text-gray-600 mb-2">
+									<Mail className="w-5 h-5 text-[#ddc98d] shrink-0" />
+									<a
+										href="mailto:info@vobiscredit.it"
+										className="hover:text-[#0b1c45]"
+									>
+										info@vobiscredit.it
+									</a>
+								</div>
+								<div className="flex items-center gap-3 text-gray-600">
+									<Mail className="w-5 h-5 text-[#ddc98d] shrink-0" />
+									<a
+										href="mailto:Vobiscredit@legalmail.it"
+										className="hover:text-[#0b1c45]"
+									>
+										pec: Vobiscredit@legalmail.it
+									</a>
+								</div>
+								<div className="mt-3 text-sm text-gray-500">
+									P.iva 18541881001 — REA RM1791277
+								</div>
+							</div>
+							{/*}
+							<h2 className="font-serif text-2xl font-bold text-[#0b1c45] mb-4">
+								Referenti
+							</h2>
+							<div className="flex flex-col gap-5">
+								{contatti.map((c) => (
+									<div key={c.email} className="pb-4">
+										<p className="font-semibold text-[#0b1c45]">{c.name}</p>
+										<p className="text-sm text-gray-500 mb-2">{c.role}</p>
+										<div className="flex items-center gap-2 text-sm text-gray-600">
+											<Mail className="w-4 h-4 text-[#ddc98d]" />
+											<a
+												href={`mailto:${c.email}`}
+												className="hover:text-[#0b1c45]"
+											>
+												{c.email}
+											</a>
+										</div>
+										<div className="flex items-center gap-2 text-sm text-gray-600">
+											<Phone className="w-4 h-4 text-[#ddc98d]" />
+											<a
+												href={`tel:${c.phone.replace(/[^+\d]/g, "")}`}
+												className="hover:text-[#0b1c45]"
+											>
+												{c.phone}
+											</a>
+										</div>
+									</div>
+								))}
+							</div>
+              */}
+						</motion.div>
+					</div>
+				</div>
+			</section>
+		</main>
+	);
 }

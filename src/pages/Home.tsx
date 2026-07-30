@@ -1,16 +1,16 @@
 import { HeroSection } from "@/sections/HeroSection";
+import { IntroSection } from "@/sections/IntroSection";
 import { ServiziOverviewSection } from "@/sections/ServiziOverviewSection";
-import { ServiziAggiuntiviSection } from "@/sections/ServiziAggiuntiviSection";
-import { PercheSceglierciSection } from "@/sections/PercheSceglierciSection";
+import { MissionSection } from "@/sections/MissionSection";
 import { CTABannerSection } from "@/sections/CTABannerSection";
 
 export function Home() {
 	return (
 		<main>
 			<HeroSection />
-			<PercheSceglierciSection />
+			<IntroSection />
 			<ServiziOverviewSection />
-			<ServiziAggiuntiviSection />
+			<MissionSection />
 			<CTABannerSection />
 		</main>
 	);

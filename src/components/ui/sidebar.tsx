@@ -620,7 +620,7 @@ function SidebarMenuSkeleton({
     >
       {showIcon && (
         <Skeleton
-          className="size-4 rounded-md"
+          className="size-4"
           data-sidebar="menu-skeleton-icon"
         />
       )}

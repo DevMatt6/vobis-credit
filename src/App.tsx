@@ -4,12 +4,9 @@ import { Footer } from '@/components/layout/Footer';
 import { ScrollToTop } from '@/components/layout/ScrollToTop';
 import { Home } from '@/pages/Home';
 import { ChiSiamo } from '@/pages/ChiSiamo';
+import { Management } from '@/pages/Management';
 import { Servizi } from '@/pages/Servizi';
-import { Trasporti } from '@/pages/Trasporti';
-import { Logistica } from '@/pages/Logistica';
-import { Traslochi } from '@/pages/Traslochi';
-import { Corriere } from '@/pages/Corriere';
-import { Magazzini } from '@/pages/Magazzini';
+import { Sedi } from '@/pages/Sedi';
 import { Contatti } from '@/pages/Contatti';
 
 function App() {
@@ -22,12 +19,9 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/chi-siamo" element={<ChiSiamo />} />
+            <Route path="/management" element={<Management />} />
             <Route path="/servizi" element={<Servizi />} />
-            <Route path="/servizi/trasporti" element={<Trasporti />} />
-            <Route path="/servizi/logistica" element={<Logistica />} />
-            <Route path="/servizi/traslochi" element={<Traslochi />} />
-            <Route path="/servizi/corriere" element={<Corriere />} />
-            <Route path="/servizi/magazzini" element={<Magazzini />} />
+            <Route path="/sedi" element={<Sedi />} />
             <Route path="/contatti" element={<Contatti />} />
           </Routes>
         </main>

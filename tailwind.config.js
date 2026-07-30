@@ -50,23 +50,18 @@ module.exports = {
         },
         // Brand colors
         navy: {
-          DEFAULT: "#1E285C",
-          light: "#2A3A7A",
-          dark: "#151C42",
+          DEFAULT: "#0b1c45",
+          light: "#17306d",
+          dark: "#081535",
         },
-        healthcare: {
-          DEFAULT: "#09A24B",
-          light: "#0BC45A",
-          dark: "#07803D",
+        gold: {
+          DEFAULT: "#ddc98d",
+          light: "#eadcb1",
+          dark: "#c5af6c",
         },
-        cyan: {
-          soft: "#BFE5E8",
-          lighter: "#E8F4F5",
-        },
-        brand: {
-          yellow: "#FCD34D",
-          pink: "#FCE7F3",
-          blue: "#DBEAFE",
+        ivory: {
+          DEFAULT: "#f9f6ec",
+          dark: "#f1e7c8",
         },
       },
       borderRadius: {

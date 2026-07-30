@@ -9,24 +9,24 @@ export function HeroSection() {
 			{/* Background image */}
 			<div
 				className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-				style={{ backgroundImage: "url('/hero-seco.jpg')" }}
+				style={{ backgroundImage: "url('/img/hero.jpg')" }}
 			/>
 
 			{/* Dark overlay */}
-			<div className="absolute inset-0 bg-gradient-to-r from-[#0d2240]/95 via-[#0d2240]/70 to-transparent" />
+			<div className="absolute inset-0 bg-gradient-to-r from-[#0b1c45]/95 via-[#0b1c45]/75 to-[#0b1c45]/30" />
 
 			{/* Content */}
 			<div className="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32">
-				<div className="max-w-2xl text-left">
+				<div className="max-w-3xl text-left">
 					<motion.div
 						initial={{ opacity: 0, y: -20 }}
 						animate={{ opacity: 1, y: 0 }}
 						transition={{ duration: 0.5 }}
-						className="inline-flex items-center gap-2 bg-[#f47820]/20 border border-[#f47820]/40 rounded-full px-4 py-1.5 mb-6"
+						className="inline-flex items-center gap-2 bg-[#ddc98d]/15 px-4 py-1.5 mb-6"
 					>
-						<span className="w-2 h-2 rounded-full bg-[#f47820] animate-pulse" />
-						<span className="text-[#f47820] text-sm font-semibold">
-							Trasporti & Logistica — Monterotondo (RM)
+						<span className="w-2 h-2 bg-[#ddc98d] animate-pulse" />
+						<span className="text-[#ddc98d] text-sm font-semibold">
+							Gestione Crediti Deteriorati NPL & UTP
 						</span>
 					</motion.div>
 
@@ -34,10 +34,10 @@ export function HeroSection() {
 						initial={{ opacity: 0, y: 30 }}
 						animate={{ opacity: 1, y: 0 }}
 						transition={{ duration: 0.6, delay: 0.1 }}
-						className="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-tight mb-6"
+						className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6"
 					>
-						Muoviamo il tuo <span className="text-[#f47820]">business</span>{" "}
-						ovunque nel mondo
+						Competenza, esperienza e{" "}
+						<span className="text-[#ddc98d]">innovazione</span>
 					</motion.h1>
 
 					<motion.p
@@ -46,9 +46,10 @@ export function HeroSection() {
 						transition={{ duration: 0.6, delay: 0.2 }}
 						className="text-lg text-gray-200 mb-10 leading-relaxed"
 					>
-						Se.co. Transport Srl offre soluzioni complete di trasporto nazionale
-						e internazionale, logistica, facchinaggio, traslochi, corriere e
-						gestione magazzini. Professionalità e affidabilità in ogni consegna.
+						Vobis Credit S.r.l. è specializzata nell'acquisto, nella gestione e
+						nella valorizzazione di portafogli di crediti deteriorati (NPL) e
+						UTP, al servizio di banche, intermediari finanziari, investitori e
+						imprese.
 					</motion.p>
 
 					<motion.div
@@ -60,10 +61,10 @@ export function HeroSection() {
 						<Button
 							asChild
 							size="lg"
-							className="bg-[#f47820] hover:bg-[#d4651a] text-white font-bold rounded-full px-8 shadow-lg transition-all hover:scale-105"
+							className="bg-[#ddc98d] hover:bg-[#c5af6c] text-[#0b1c45] font-bold px-8 shadow-lg transition-all hover:scale-105"
 						>
 							<Link to="/contatti">
-								Richiedi Preventivo
+								Contattaci
 								<ArrowRight className="ml-2 w-5 h-5" />
 							</Link>
 						</Button>
@@ -71,7 +72,7 @@ export function HeroSection() {
 							asChild
 							size="lg"
 							variant="outline"
-							className="border-white text-white bg-transparent hover:bg-white hover:text-[#1a3a6b] rounded-full px-8 transition-all"
+							className="text-white bg-transparent hover:bg-white hover:text-[#0b1c45] px-8 transition-all"
 						>
 							<Link to="/servizi">Scopri i Servizi</Link>
 						</Button>
