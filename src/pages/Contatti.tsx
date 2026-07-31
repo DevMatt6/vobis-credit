@@ -1,31 +1,32 @@
 import { PageHeaderSection } from "@/sections/PageHeaderSection";
 import { motion } from "framer-motion";
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 
-const contatti = [
-	{
-		name: "Riccardo Achilli",
-		role: "Founder & CEO",
-		email: "r.achilli@vobiscredit.it",
-		phone: "+39 392-7722177",
-	},
-	{
-		name: "Dott. Francesco Trotta",
-		role: "Responsabile Strategico – Closing, Acquisto e Gestione del Credito",
-		email: "f.trotta@vobiscredit.it",
-		phone: "+39 392-7707780",
-	},
-	{
-		name: "Pino Cascioli",
-		role: "Managing Director",
-		email: "p.cascioli@vobiscredit.it",
-		phone: "+39 392-7931777",
-	},
-];
+// Referenti data kept for future use in the commented-out "Referenti" section below.
+// const contatti = [
+// 	{
+// 		name: "Riccardo Achilli",
+// 		role: "Founder & CEO",
+// 		email: "r.achilli@vobiscredit.it",
+// 		phone: "+39 392-7722177",
+// 	},
+// 	{
+// 		name: "Dott. Francesco Trotta",
+// 		role: "Responsabile Strategico – Closing, Acquisto e Gestione del Credito",
+// 		email: "f.trotta@vobiscredit.it",
+// 		phone: "+39 392-7707780",
+// 	},
+// 	{
+// 		name: "Pino Cascioli",
+// 		role: "Managing Director",
+// 		email: "p.cascioli@vobiscredit.it",
+// 		phone: "+39 392-7931777",
+// 	},
+// ];
 
 export function Contatti() {
 	return (
