@@ -3,9 +3,10 @@ import { CTABannerSection } from "@/sections/CTABannerSection";
 import { motion } from "framer-motion";
 
 const featured = {
-	name: "Dott. Pino Cascioli",
-	role: "Responsabile Finanziario",
-	desc: "Coordina la pianificazione economico-finanziaria della società, le attività di investimento e le relazioni con gli operatori finanziari e gli investitori istituzionali.",
+	name: "Dott. Francesco Trotta",
+	role: "Responsabile Selezione, Acquisto e Gestione dei Crediti",
+	desc: "È responsabile dell'individuazione, dell'analisi e dell'acquisizione dei portafogli NPL e UTP, coordinandone successivamente la gestione operativa. Svolge la propria attività in stretta collaborazione con l'Avv. Alex Alessi, responsabile del coordinamento delle operazioni di closing e delle attività di recupero stragiudiziale.",
+
 	img: "/img/cascioli.jpeg",
 };
 
@@ -16,9 +17,9 @@ const team = [
 		desc: "Guida lo sviluppo del business, la creazione di nuove partnership strategiche e le relazioni commerciali con banche, intermediari finanziari, fondi e investitori.",
 	},
 	{
-		name: "Dott. Francesco Trotta",
-		role: "Responsabile Selezione, Acquisto e Gestione dei Crediti",
-		desc: "È responsabile dell'individuazione, dell'analisi e dell'acquisizione dei portafogli NPL e UTP, coordinandone successivamente la gestione operativa. Svolge la propria attività in stretta collaborazione con l'Avv. Alex Alessi, responsabile del coordinamento delle operazioni di closing e delle attività di recupero stragiudiziale.",
+		name: "Dott. Pino Cascioli",
+		role: "Responsabile Finanziario",
+		desc: "Coordina la pianificazione economico-finanziaria della società, le attività di investimento e le relazioni con gli operatori finanziari e gli investitori istituzionali.",
 	},
 ];
 
