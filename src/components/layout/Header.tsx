@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X } from "lucide-react";
+import { Menu, Phone, X } from "lucide-react";
 
 const navItems = [
 	{ label: "Home", href: "/" },
@@ -65,12 +65,13 @@ export function Header() {
 							{item.label}
 						</Link>
 					))}
-					<Link
-						to="/contatti"
-						className="ml-3 px-5 py-2.5 bg-[#ddc98d] text-[#0b1c45] text-sm font-bold hover:bg-[#c5af6c] transition-colors shadow-md"
+					<a
+						href="tel:800966560"
+						className="ml-3 px-5 py-2.5 bg-[#ddc98d] text-[#0b1c45] text-sm font-bold hover:bg-[#c5af6c] transition-colors shadow-md inline-flex items-center gap-2"
 					>
-						Contattaci
-					</Link>
+						<Phone className="w-4 h-4" />
+						<span>800 96 65 60</span>
+					</a>
 				</nav>
 
 				{/* Mobile toggle */}
@@ -104,12 +105,13 @@ export function Header() {
 								{item.label}
 							</Link>
 						))}
-						<Link
-							to="/contatti"
-							className="mt-2 px-4 py-2.5 bg-[#0b1c45] text-white text-sm font-bold text-center"
+						<a
+							href="tel:800966560"
+							className="mt-2 px-4 py-3 bg-[#ddc98d] text-[#0b1c45] text-sm font-bold text-center inline-flex items-center justify-center gap-2"
 						>
-							Contattaci
-						</Link>
+							<Phone className="w-4 h-4" />
+							<span>Chiama il Numero Verde</span>
+						</a>
 					</nav>
 				</div>
 			)}

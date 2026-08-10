@@ -1,6 +1,6 @@
 import { PageHeaderSection } from "@/sections/PageHeaderSection";
 import { motion } from "framer-motion";
-import { Mail, MapPin } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -123,6 +123,13 @@ export function Contatti() {
 								<h2 className="font-serif text-2xl font-bold text-[#0b1c45] mb-4">
 									Sede Legale
 								</h2>
+								<a
+									href="tel:800966560"
+									className="mb-5 inline-flex items-center gap-3 bg-[#ddc98d] text-[#0b1c45] px-5 py-4 font-bold hover:bg-[#c5af6c] transition-colors shadow-md"
+								>
+									<Phone className="w-5 h-5 shrink-0" />
+									<span>Chiama il Numero Verde 800 96 65 60</span>
+								</a>
 								<div className="flex items-start gap-3 text-gray-600 mb-2">
 									<MapPin className="w-5 h-5 text-[#ddc98d] mt-0.5 shrink-0" />
 									<span>Viale dell'Arte 19/a – 00144 Roma</span>
