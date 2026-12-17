@@ -2,14 +2,6 @@ import { PageHeaderSection } from "@/sections/PageHeaderSection";
 import { CTABannerSection } from "@/sections/CTABannerSection";
 import { motion } from "framer-motion";
 
-const featured = {
-	name: "Dott. Francesco Trotta",
-	role: "Responsabile Selezione, Acquisto e Gestione dei Crediti",
-	desc: "È responsabile dell'individuazione, dell'analisi e dell'acquisizione dei portafogli NPL e UTP, coordinandone successivamente la gestione operativa. Svolge la propria attività in stretta collaborazione con l'Avv. Alex Alessi, responsabile del coordinamento delle operazioni di closing e delle attività di recupero stragiudiziale.",
-
-	img: "/img/cascioli.jpeg",
-};
-
 const team = [
 	{
 		name: "Dott. Riccardo Achilli",
@@ -20,6 +12,11 @@ const team = [
 		name: "Dott. Pino Cascioli",
 		role: "Responsabile Finanziario",
 		desc: "Coordina la pianificazione economico-finanziaria della società, le attività di investimento e le relazioni con gli operatori finanziari e gli investitori istituzionali.",
+	},
+	{
+		name: "Avv. Gabriele Costantini",
+		role: "Collaboratore",
+		desc: "Specializzato in consulenza e tutela giudiziale/stragiudiziale, procedure esecutive, esdebitazione.",
 	},
 ];
 
@@ -34,33 +31,7 @@ export function Management() {
 
 			<section className="py-24 bg-white">
 				<div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-					{/* Featured member — full width, alone, with photo */}
-					<motion.div
-						initial={{ opacity: 0, y: 20 }}
-						whileInView={{ opacity: 1, y: 0 }}
-						viewport={{ once: true }}
-						transition={{ duration: 0.5 }}
-						className="bg-[#0b1c45]/10 p-8 flex flex-col sm:flex-row gap-6 items-center justify-center mb-8"
-					>
-						<img
-							src={featured.img}
-							alt={featured.name}
-							className="w-72 h-72 sm:w-[26rem] sm:h-[26rem] object-cover shrink-0"
-						/>
-						<div>
-							<h3 className="font-serif text-2xl sm:text-3xl font-bold text-[#0b1c45]">
-								{featured.name}
-							</h3>
-							<p className="text-[#ddc98d] text-base font-semibold mb-2">
-								{featured.role}
-							</p>
-							<p className="text-gray-600 text-base leading-relaxed">
-								{featured.desc}
-							</p>
-						</div>
-					</motion.div>
-
-					{/* Other members — together, no photos */}
+					{/* Members — together, no photos */}
 					<div className="grid sm:grid-cols-1 gap-6">
 						{team.map((m, i) => (
 							<motion.div
