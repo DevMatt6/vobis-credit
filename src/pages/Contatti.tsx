@@ -15,12 +15,6 @@ import { Label } from "@/components/ui/label";
 // 		phone: "+39 392-7722177",
 // 	},
 // 	{
-// 		name: "Dott. Francesco Trotta",
-// 		role: "Responsabile Strategico – Closing, Acquisto e Gestione del Credito",
-// 		email: "f.trotta@vobiscredit.it",
-// 		phone: "+39 392-7707780",
-// 	},
-// 	{
 // 		name: "Pino Cascioli",
 // 		role: "Managing Director",
 // 		email: "p.cascioli@vobiscredit.it",
